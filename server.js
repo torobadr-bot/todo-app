@@ -26,7 +26,7 @@ const apiRoutes = require('./routes/api');
 app.use('/api', auth.authMiddleware, apiRoutes);
 
 // Serve index.html for all other routes (SPA fallback)
-app.get('*', (req, res) => {
+app.get('/{*path}', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
