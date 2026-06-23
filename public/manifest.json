@@ -1,0 +1,22 @@
+{
+  "name": "Todo App",
+  "short_name": "Todo",
+  "description": "A beautiful glassmorphism todo app with pomodoro timer, tags, subtasks, and more",
+  "start_url": "todo.html",
+  "display": "standalone",
+  "background_color": "#eef2f7",
+  "theme_color": "#0066cc",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230066cc'/><text x='50' y='68' text-anchor='middle' font-size='55' fill='white'>✦</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230066cc'/><text x='50' y='68' text-anchor='middle' font-size='55' fill='white'>✦</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

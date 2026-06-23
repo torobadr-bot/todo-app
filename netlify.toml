@@ -1,0 +1,8 @@
+[build]
+  publish = "public"
+  command = "node netlify-build.js"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

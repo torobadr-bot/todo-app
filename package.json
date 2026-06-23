@@ -1,0 +1,16 @@
+{
+  "name": "todo-app",
+  "version": "2.0.0",
+  "description": "Full-stack todo app with glassmorphism UI, pomodoro timer, tags, subtasks, and more",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "sql.js": "^1.11.0",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
